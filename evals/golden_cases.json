@@ -1,0 +1,16 @@
+[
+  {
+    "case_id": "demo_001",
+    "expected_constraints": [
+      "near-term home liquidity"
+    ],
+    "expected_missing_information": [
+      "tax basis for concentrated stock",
+      "account-level liquidity restrictions"
+    ],
+    "critical_assumptions": [
+      "home purchase timing",
+      "income continuity"
+    ]
+  }
+]

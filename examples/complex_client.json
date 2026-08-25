@@ -1,0 +1,30 @@
+{
+  "age": 48,
+  "annual_income": 500000,
+  "annual_spending": 200000,
+  "cash": 400000,
+  "taxable_assets": 1800000,
+  "retirement_assets": 1000000,
+  "concentrated_stock": 900000,
+  "risk_tolerance": "moderate_high",
+  "goals": [
+    {
+      "name": "Home purchase",
+      "amount": 800000,
+      "horizon_years": 2,
+      "priority": "high"
+    },
+    {
+      "name": "College",
+      "amount": 300000,
+      "horizon_years": 5,
+      "priority": "high"
+    },
+    {
+      "name": "Retirement",
+      "amount": null,
+      "horizon_years": 10,
+      "priority": "high"
+    }
+  ]
+}
